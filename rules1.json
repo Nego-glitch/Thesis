@@ -1,0 +1,1587 @@
+[
+  {
+    "name": "Apriori_10",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.19704761904761905,
+      "confidence": 1.0,
+      "conf_lo": 0.9977635567899765,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 2069,
+      "antecedent_len": 1
+    }
+  },
+  {
+    "name": "Apriori_168",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Laba"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.09066666666666667,
+      "confidence": 1.0,
+      "conf_lo": 0.9951515804204547,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 952,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_167",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Vidējs (1–10)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.08485714285714285,
+      "confidence": 1.0,
+      "conf_lo": 0.9948212790536359,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 891,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_163",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Vidēja"
+      }
+    ],
+    "_metrics": {
+      "support": 0.08,
+      "confidence": 1.0,
+      "conf_lo": 0.9945084970960244,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 840,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_162",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Augsta"
+      }
+    ],
+    "_metrics": {
+      "support": 0.0739047619047619,
+      "confidence": 1.0,
+      "conf_lo": 0.9940581463547407,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 776,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_166",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Mazs (<1)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.06723809523809524,
+      "confidence": 1.0,
+      "conf_lo": 0.9934726642739496,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 706,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_170",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Vidēja"
+      }
+    ],
+    "_metrics": {
+      "support": 0.06571428571428571,
+      "confidence": 1.0,
+      "conf_lo": 0.9933222660687832,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 690,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_171",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.05904761904761905,
+      "confidence": 1.0,
+      "conf_lo": 0.9925736481654468,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 620,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_172",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Mežains",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.054285714285714284,
+      "confidence": 1.0,
+      "conf_lo": 0.9919272106395033,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 570,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_165",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Liels (>10)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.04495238095238095,
+      "confidence": 1.0,
+      "conf_lo": 0.9902665832073873,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 472,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_164",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Zema"
+      }
+    ],
+    "_metrics": {
+      "support": 0.04314285714285714,
+      "confidence": 1.0,
+      "conf_lo": 0.9898622712958486,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 453,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_169",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Slikta"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.04066666666666666,
+      "confidence": 1.0,
+      "conf_lo": 0.9892512910890551,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 427,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_135",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Plakans"
+      }
+    ],
+    "_metrics": {
+      "support": 0.037904761904761906,
+      "confidence": 1.0,
+      "conf_lo": 0.9884766707071808,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 398,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_335",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Plakans"
+      }
+    ],
+    "_metrics": {
+      "support": 0.037904761904761906,
+      "confidence": 1.0,
+      "conf_lo": 0.9884766707071808,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 398,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_173",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Kalnains",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03742857142857143,
+      "confidence": 1.0,
+      "conf_lo": 0.9883316892420013,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 393,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_408",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Laba"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Vidējs (1–10)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03695238095238095,
+      "confidence": 1.0,
+      "conf_lo": 0.988183013120204,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 388,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_402",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Laba"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Vidēja"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03619047619047619,
+      "confidence": 1.0,
+      "conf_lo": 0.9879370865948005,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 380,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_406",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Laba"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Mazs (<1)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03542857142857143,
+      "confidence": 1.0,
+      "conf_lo": 0.9876807064722294,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 372,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_177",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Iekšzemes ūdeņi (Ezeri/Upes)",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.035333333333333335,
+      "confidence": 1.0,
+      "conf_lo": 0.9876478906539289,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 371,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_401",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Vidēja"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Vidējs (1–10)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.035333333333333335,
+      "confidence": 1.0,
+      "conf_lo": 0.9876478906539289,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 371,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_78",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Mežains"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.034761904761904765,
+      "confidence": 1.0,
+      "conf_lo": 0.9874472647435865,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 365,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_260",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Mežains",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Mežains"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.034761904761904765,
+      "confidence": 1.0,
+      "conf_lo": 0.9874472647435865,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 365,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_396",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Laba"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Augsta"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03457142857142857,
+      "confidence": 1.0,
+      "conf_lo": 0.9873789332899445,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 363,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_178",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Atklāti ūdeņi",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.034,
+      "confidence": 1.0,
+      "conf_lo": 0.9871694012572536,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 357,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_217",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "Has terrain: Iekšzemes ūdeņi (Ezeri/Upes)",
+        "op": "eq",
+        "value": "True"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03314285714285714,
+      "confidence": 1.0,
+      "conf_lo": 0.9868417253681365,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 348,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_175",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Pilsētas",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03238095238095238,
+      "confidence": 1.0,
+      "conf_lo": 0.986536080976303,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 340,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_216",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "Has terrain: Piekrastes",
+        "op": "eq",
+        "value": "True"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03133333333333333,
+      "confidence": 1.0,
+      "conf_lo": 0.9860918705099293,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 329,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_395",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Augsta"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Vidējs (1–10)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03133333333333333,
+      "confidence": 1.0,
+      "conf_lo": 0.9860918705099293,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 329,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_174",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Piekrastes",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.03123809523809524,
+      "confidence": 1.0,
+      "conf_lo": 0.9860500299193794,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 328,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_409",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Vidēja"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Vidējs (1–10)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.029619047619047618,
+      "confidence": 1.0,
+      "conf_lo": 0.9852981475014698,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 311,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_400",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Vidēja"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Mazs (<1)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02819047619047619,
+      "confidence": 1.0,
+      "conf_lo": 0.9845640529377191,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 296,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_219",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Iekšzemes ūdeņi (Ezeri/Upes)",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "Has terrain: Mežains",
+        "op": "eq",
+        "value": "True"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02638095238095238,
+      "confidence": 1.0,
+      "conf_lo": 0.9835218548247994,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 277,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_410",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Vidējs (1–10)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.026285714285714287,
+      "confidence": 1.0,
+      "conf_lo": 0.9834630899865514,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 276,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_413",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Mežains",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Laba"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02619047619047619,
+      "confidence": 1.0,
+      "conf_lo": 0.9834039045137022,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 275,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_403",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Vidēja"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Vidēja"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02580952380952381,
+      "confidence": 1.0,
+      "conf_lo": 0.9831628646389514,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 271,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_412",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Laba"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.025047619047619048,
+      "confidence": 1.0,
+      "conf_lo": 0.9826591516469945,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 263,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_55",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Kalnains"
+      }
+    ],
+    "_metrics": {
+      "support": 0.024761904761904763,
+      "confidence": 1.0,
+      "conf_lo": 0.9824624009833205,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 260,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_218",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Piekrastes",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "Has terrain: Mežains",
+        "op": "eq",
+        "value": "True"
+      }
+    ],
+    "_metrics": {
+      "support": 0.024761904761904763,
+      "confidence": 1.0,
+      "conf_lo": 0.9824624009833205,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 260,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_232",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Kalnains",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Kalnains"
+      }
+    ],
+    "_metrics": {
+      "support": 0.024761904761904763,
+      "confidence": 1.0,
+      "conf_lo": 0.9824624009833205,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 260,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_40",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Iekšzemes ūdeņi (Ezeri/Upes)"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.024476190476190478,
+      "confidence": 1.0,
+      "conf_lo": 0.9822611344232678,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 257,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_224",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Iekšzemes ūdeņi (Ezeri/Upes)",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Iekšzemes ūdeņi (Ezeri/Upes)"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.024476190476190478,
+      "confidence": 1.0,
+      "conf_lo": 0.9822611344232678,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 257,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_404",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Vidēja"
+      }
+    ],
+    "_metrics": {
+      "support": 0.024476190476190478,
+      "confidence": 1.0,
+      "conf_lo": 0.9822611344232678,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 257,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_176",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Arktisks/Ledājs",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      }
+    ],
+    "_metrics": {
+      "support": 0.024285714285714285,
+      "confidence": 1.0,
+      "conf_lo": 0.9821243705157892,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 255,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_397",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Vidēja"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Augsta"
+      }
+    ],
+    "_metrics": {
+      "support": 0.024285714285714285,
+      "confidence": 1.0,
+      "conf_lo": 0.9821243705157892,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 255,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_394",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Mazs (<1)"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Augsta"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02419047619047619,
+      "confidence": 1.0,
+      "conf_lo": 0.9820551946874051,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 254,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_411",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Mežains",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Vidējs (1–10)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02219047619047619,
+      "confidence": 1.0,
+      "conf_lo": 0.9804678867311134,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 233,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_405",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Mežains",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Vidēja"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02142857142857143,
+      "confidence": 1.0,
+      "conf_lo": 0.979786759017678,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 225,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_398",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Augsta"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02095238095238095,
+      "confidence": 1.0,
+      "conf_lo": 0.9793363934487818,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 220,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_399",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Mežains",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Pēdējās zināmās atrašanās vietas noteiktība",
+        "op": "eq",
+        "value": "Augsta"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02095238095238095,
+      "confidence": 1.0,
+      "conf_lo": 0.9793363934487818,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 220,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_122",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Pilsētas"
+      }
+    ],
+    "_metrics": {
+      "support": 0.020761904761904763,
+      "confidence": 1.0,
+      "conf_lo": 0.979150577456141,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 218,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_332",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Pilsētas",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Pilsētas"
+      }
+    ],
+    "_metrics": {
+      "support": 0.020761904761904763,
+      "confidence": 1.0,
+      "conf_lo": 0.979150577456141,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 218,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_29",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Atklāti ūdeņi"
+      }
+    ],
+    "_metrics": {
+      "support": 0.020476190476190478,
+      "confidence": 1.0,
+      "conf_lo": 0.9788655018574125,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 215,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_221",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Atklāti ūdeņi",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Atklāti ūdeņi"
+      }
+    ],
+    "_metrics": {
+      "support": 0.020476190476190478,
+      "confidence": 1.0,
+      "conf_lo": 0.9788655018574125,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 215,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_407",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Vidēja"
+      },
+      {
+        "field": "Meklēšanas teritorijas izmērs (km2)",
+        "op": "eq",
+        "value": "Mazs (<1)"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02019047619047619,
+      "confidence": 1.0,
+      "conf_lo": 0.9785725225743807,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 212,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_414",
+    "action": "Hibrīdā meklēšana",
+    "all": [
+      {
+        "field": "Has terrain: Plakans",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Apvienotās"
+      },
+      {
+        "field": "Redzamība",
+        "op": "eq",
+        "value": "Vidēja"
+      }
+    ],
+    "_metrics": {
+      "support": 0.02019047619047619,
+      "confidence": 1.0,
+      "conf_lo": 0.9785725225743807,
+      "conf_hi": 1.0,
+      "lift": 2.902155887230514,
+      "n_covered": 212,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_97",
+    "action": "Līnijas meklēšana gar krastu",
+    "all": [
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Jūras"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Piekrastes"
+      }
+    ],
+    "_metrics": {
+      "support": 0.022952380952380953,
+      "confidence": 0.9198473282442748,
+      "conf_lo": 0.8795388069906732,
+      "conf_hi": 0.9495691430181686,
+      "lift": 10.253075314824718,
+      "n_covered": 241,
+      "antecedent_len": 2
+    }
+  },
+  {
+    "name": "Apriori_298",
+    "action": "Līnijas meklēšana gar krastu",
+    "all": [
+      {
+        "field": "Has terrain: Piekrastes",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Jūras"
+      },
+      {
+        "field": "Reljefs (galvenais)",
+        "op": "eq",
+        "value": "Piekrastes"
+      }
+    ],
+    "_metrics": {
+      "support": 0.022952380952380953,
+      "confidence": 0.9198473282442748,
+      "conf_lo": 0.8795388069906732,
+      "conf_hi": 0.9495691430181686,
+      "lift": 10.253075314824718,
+      "n_covered": 241,
+      "antecedent_len": 3
+    }
+  },
+  {
+    "name": "Apriori_179",
+    "action": "Līnijas meklēšana gar krastu",
+    "all": [
+      {
+        "field": "Has terrain: Piekrastes",
+        "op": "eq",
+        "value": "True"
+      },
+      {
+        "field": "MGM tips",
+        "op": "eq",
+        "value": "Jūras"
+      }
+    ],
+    "_metrics": {
+      "support": 0.023523809523809523,
+      "confidence": 0.826086956521739,
+      "conf_lo": 0.773471330082431,
+      "conf_hi": 0.8683683432990159,
+      "lift": 9.207975630019384,
+      "n_covered": 247,
+      "antecedent_len": 2
+    }
+  }
+]
